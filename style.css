@@ -1,0 +1,69 @@
+body {
+    font-family: Arial;
+    background: #eef2f7;
+    text-align: center;
+}
+
+.container {
+    width: 500px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+input, button {
+    padding: 10px;
+    margin: 5px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    margin: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    color: white;
+}
+
+/* COLORES */
+.normal { background: #4CAF50; }
+.proxima { background: #ff9800; }
+.vencida { background: #f44336; }
+.completada {
+    background: gray;
+    text-decoration: line-through;
+}
+
+/* BOTONES */
+button {
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* BUSCADOR */
+.buscador-box {
+    margin-top: 10px;
+}
+
+#buscador {
+    width: 80%;
+}
+
+/* PDF */
+.pdf-link {
+    display: block;
+    margin-top: 8px;
+    color: yellow;
+    text-decoration: underline;
+}
+
+/* MODO OSCURO */
+.dark {
+    background: #1e1e1e;
+    color: white;
+}
